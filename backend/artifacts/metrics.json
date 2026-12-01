@@ -1,0 +1,22 @@
+{
+  "electricity_kwh": {
+    "mae": 9.11,
+    "rmse": 13.53,
+    "r2": 0.9631
+  },
+  "water_liters": {
+    "mae": 76.88,
+    "rmse": 309.17,
+    "r2": 0.943
+  },
+  "anomaly_detection": {
+    "precision": 0.312,
+    "recall": 0.441,
+    "f1": 0.366
+  },
+  "dataset": {
+    "rows": 4320,
+    "days": 180,
+    "features": 9
+  }
+}
